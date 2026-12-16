@@ -60,6 +60,135 @@ Project Status :
 
 Day 2 practical tasks completed.
 
+___________________________________________
+
+Day 3/30 – Candidates and Applications
+
+Challenge: Build a Candidate and Job Application Management System in Salesforce.
+
+What I Built :
+
+Created a custom Candidate object with Email, Phone, and Total Experience fields.
+
+Created an Application junction object to establish a Many-to-Many relationship between Candidate and Job Opening.
+
+Configured two Master-Detail Relationships connecting Application with Candidate and Job Opening.
+
+Created a Stage picklist with Applied, Screening, Interview, Offered, Hired, and Rejected values.
+
+Created a Roll-Up Summary Field (Applicant Count) on Job Opening to automatically count applications.
+
+Records Created
+
+Created three candidate records:
+
+ Candidate
+
+ Total Experience
+
+ Priya Sharma
+
+3 Years
+
+Arjun Reddy
+
+1.5 Years
+
+Sneha Rao
+
+0 Years
+
+Applications Created
+
+Candidate
+
+Job Opening
+
+Stage
+
+Priya Sharma
+
+Salesforce Developer
+
+Applied
+
+Arjun Reddy
+
+QA Engineer
+
+Applied
+
+Sneha Rao
+
+QA Engineer
+
+Applied
+
+Final Result
+
+Successfully created the Candidate and Application objects and established the Many-to-Many relationship using a Junction Object.
+
+QA Engineer Applicant Count: 2
+
+Key Learnings
+
+Custom Objects and Custom Fields
+
+Junction Objects
+
+Master-Detail Relationships
+
+Picklist Fields
+
+Roll-Up Summary Fields
+
+Status: Day 3 Successfully Completed!
+
+__________________________________________
+
+## Day 3/30 – Candidates and Applications
+
+**Challenge:** Build a Candidate and Job Application Management System using Salesforce.
+
+### What I Built
+
+- Created a custom **Candidate** object with Email, Phone, and Total Experience fields.
+- Created an **Application** junction object to establish a Many-to-Many relationship between Candidates and Job Openings.
+- Configured two **Master-Detail Relationships** connecting Application with Candidate and Job Opening.
+- Created a **Stage Picklist** with Applied, Screening, Interview, Offered, Hired, and Rejected values.
+- Created a **Roll-Up Summary Field (Applicant Count)** on Job Opening to automatically count applications.
+
+### Candidates Created
+
+- **Priya Sharma** – 3 Years of Experience
+- **Arjun Reddy** – 1.5 Years of Experience
+- **Sneha Rao** – 0 Years of Experience
+
+### Applications Created
+
+- Priya Sharma applied for Salesforce Developer.
+- Arjun Reddy applied for QA Engineer.
+- Sneha Rao applied for QA Engineer.
+
+### Final Result
+
+Successfully created the Candidate and Application objects and established a **Many-to-Many Relationship** using a Junction Object.
+
+**Applicant Count Verification:**
+- Salesforce Developer: 1 Applicant
+- QA Engineer: 2 Applicants
+
+### Key Learnings
+
+- Custom Objects and Custom Fields
+- Junction Objects
+- Master-Detail Relationships
+- Picklist Fields
+- Roll-Up Summary Fields
+
+**Status:** Day 3 Successfully Completed! ✅
+
+
 
 
 
