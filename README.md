@@ -104,8 +104,49 @@ Successfully created the Candidate and Application objects and established a **M
 
 **Status:** Day 3 Successfully Completed! ✅
 
+_________________________________________________
 
 
+## Day 4/30 – Validation Rules and Cross-Object Formula
+
+**Challenge:** Improve the Candidate and Job Application Management System using Salesforce Validation Rules and Cross-Object Formula Fields.
+
+### What I Built
+
+- Created a **Validation Rule (Experience_Not_Negative)** on Candidate to prevent recruiters from entering negative years of experience.
+- Created a **Validation Rule (Job_Must_Be_Open)** on Application to prevent new applications for jobs with Closed status.
+- Created a **Cross-Object Formula Field (Meets Experience)** on Application to compare a candidate's total experience with the minimum experience required for a job.
+- Configured the formula field with **Checkbox** return type to automatically display TRUE or FALSE.
+
+### Validation Rules Created
+
+- **Experience_Not_Negative:** Prevents users from entering negative experience values.
+- **Job_Must_Be_Open:** Blocks new applications when the selected job's status is Closed.
+
+### Formula Field Created
+
+**Meets Experience**
+
+Compared:
+- Candidate's Total Experience
+- Job Opening's Minimum Experience
+
+Formula:
+
+```sql
+Candidate__r.Total_Experience__c >= Job_Opening__r.Min_Experience__c
+```
+
+### Key Learnings
+
+- Validation Rules
+- AND() Function
+- ISNEW() Function
+- ISPICKVAL() Function
+- Cross-Object Formula Fields
+- Checkbox Formula Fields
+
+**Status:** Day 4 Successfully Completed! ✅
 
 
 
