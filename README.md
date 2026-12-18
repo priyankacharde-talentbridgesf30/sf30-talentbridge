@@ -149,6 +149,47 @@ Candidate__r.Total_Experience__c >= Job_Opening__r.Min_Experience__c
 **Status:** Day 4 Successfully Completed! ✅
 
 
+## Day 5 — User Management & Permission Sets
+
+### What I Learned
+Today, I learned how to manage users and control access using Profiles, Field-Level Security, and Permission Sets in Salesforce.
+
+### Tasks Completed
+
+**1. Created a Hiring Manager User**
+- Created a new user named Hiring Manager.
+- Assigned Salesforce License.
+- Selected Standard User Profile.
+
+**2. Configured Field-Level Security**
+- Set the Application Stage field as Visible and Read-Only for Standard Users.
+
+**3. Created Permission Set — TB Hiring Manager**
+- Granted Read access to Job Opening, Candidate, and Application objects.
+- Assigned the permission set to Hiring Manager.
+
+**4. Created Permission Set — TB Recruiter**
+- Granted Read, Create, and Edit access to all three objects.
+- Granted Edit Access to the Application Stage field.
+- Assigned it to Hiring Manager for testing.
+
+**5. Tested User Permissions**
+- Logged in as Hiring Manager.
+- Verified that Stage was Read-Only.
+- Assigned TB Recruiter and verified that Stage became Editable.
+- Removed TB Recruiter after testing.
+
+### Why Permission Sets?
+
+Permission Sets make it easy to give extra permissions to users without creating multiple Profiles.
+
+### Key Learning
+
+I learned how to create users, manage permissions, and test different levels of access in Salesforce.
+
+**Status: Day 5 Completed ✅**
+
+
 
 
 
