@@ -245,6 +245,48 @@ I learned how to create Record-Triggered Flows, configure entry conditions, crea
 **Status: Day 6 Completed ✅**
 
 
+## Day 7 — Apex Data Loading & Partial Save
+
+### What I Learned
+Today, I learned how to use Apex to insert multiple Candidate records in Salesforce, handle validation errors, and save valid records using partial DML operations.
+
+### Tasks Completed
+
+1. **Enabled Developer Console**
+   - Enabled Developer Console from Salesforce Setup.
+   - Opened Execute Anonymous Window.
+
+2. **Executed Apex Code**
+   - Created three Candidate records using Apex.
+   - Tested the code with one invalid experience value.
+
+3. **Identified the Error**
+   - Kiran Kumar's negative experience value triggered the validation rule.
+   - Understood why the normal insert operation failed for all records.
+
+4. **Implemented Partial Save**
+   - Used `Database.insert(people, false)`.
+   - Successfully saved valid Candidate records.
+   - Used `Database.SaveResult` to identify failed records.
+   - Displayed error messages using `System.debug()`.
+
+5. **Created Applications**
+   - Created Applications for successfully inserted candidates.
+   - Linked them to the Salesforce Developer Job Opening.
+
+6. **Corrected Candidate Data**
+   - Manually added Kiran Kumar with the correct experience value of 1 year.
+
+### Why Partial Save?
+
+Partial save allows Salesforce to save valid records even when some records fail validation. It helps prevent the entire data-loading operation from failing because of one bad record.
+
+### Key Learning
+
+Learned how to execute Apex code, handle DML errors, use Database.SaveResult, perform partial inserts, and create related Application records.
+
+**Status: Day 7 Completed ✅**
+
 
 
 
