@@ -190,6 +190,60 @@ I learned how to create users, manage permissions, and test different levels of 
 **Status: Day 5 Completed ✅**
 
 
+## Day 6 — Interview Reminders with Flow
+
+### What I Learned
+
+Today, I learned how to automate interview follow-up reminders using Record-Triggered Flow in Salesforce without writing any code.
+
+### Tasks Completed
+
+**1. Created a Record-Triggered Flow**
+- Created a new Record-Triggered Flow named Interview Reminder.
+- Selected Application as the object.
+- Configured the trigger to run when a record is created or updated.
+- Set the entry condition: Stage Equals Interview.
+
+**2. Configured Flow Conditions**
+- Selected All Conditions Are Met (AND).
+- Selected Only when a record is updated to meet the condition requirements.
+- Optimized the Flow for Actions and Related Records.
+
+**3. Created an Automatic Task**
+- Added a Create Records element to create one Task.
+- Set the Subject as Schedule interview.
+- Linked the Task to the Application record using Record ID.
+- Set the Priority to High.
+
+**4. Assigned Task to the Job Opening Owner**
+- Configured Assigned To ID using the related Job Opening's Owner ID.
+- Learned how to access related record fields using $Record.
+
+**5. Created a Due Date Formula**
+- Created a Formula Resource named Interview_Due_Dates.
+- Selected Date as the data type.
+- Used the formula TODAY() + 2 to set the Task due date two days from today.
+
+**6. Activated and Tested the Flow**
+- Saved and activated the Interview Reminder Flow.
+- Updated Priya Sharma's Application Stage to Interview.
+- Verified that a Schedule interview Task was created automatically.
+- Checked the Task Priority, Assigned To, and Due Date.
+
+**7. Tested Duplicate Prevention**
+- Saved the same Application again without making any changes.
+- Verified that no second Task was created.
+
+### Why Record-Triggered Flow?
+
+Record-Triggered Flows automate actions when records are created or updated, reducing manual work and helping users avoid missing important follow-ups.
+
+### Key Learning
+
+I learned how to create Record-Triggered Flows, configure entry conditions, create Tasks automatically, use Formula Resources, access related record fields, and prevent duplicate task creation.
+
+**Status: Day 6 Completed ✅**
+
 
 
 
