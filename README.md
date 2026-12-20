@@ -329,6 +329,38 @@ Learned how to use Apex collections, normalize email addresses, group candidate 
 **Status: Day 8 Completed ✅**
 
 
+# Day 9 — SOQL Queries and Relationships
+
+## What I Learned
+Today, I learned how to write SOQL queries using filters, relationship fields, subqueries, and aggregate functions in Salesforce.
+
+## Tasks Completed
+
+1. **SOQL Filters:** Used `WHERE` conditions to find Open Job Openings with zero applicants.
+2. **Child-to-Parent Relationship:** Used `__r` to access related Candidate, Job Opening, and Client records from Application.
+3. **Parent-to-Child Relationship:** Used a subquery to retrieve Applications related to each Job Opening.
+4. **Aggregate Queries:** Used `COUNT()` and `GROUP BY` to count Applications based on their Stage.
+5. **Bind Variables:** Used a variable in a SOQL query to find Candidates with experience greater than or equal to 2 years.
+
+## Aggregate Query Output
+
+My Salesforce org returned the following results:
+
+- Applied: 4
+- Interview: 1
+- Hired: No records found
+
+*The output depends on the records available in the Salesforce org.*
+
+## Key Learning
+
+Learned how SOQL relationships help retrieve data from related objects and how aggregate functions help summarize records efficiently.
+
+**Day 9 Completed!**
+
+
+
+
 
 
 
