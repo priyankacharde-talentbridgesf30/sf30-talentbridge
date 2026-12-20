@@ -288,6 +288,48 @@ Learned how to execute Apex code, handle DML errors, use Database.SaveResult, pe
 **Status: Day 7 Completed ✅**
 
 
+## Day 8 — Lists, Sets and Maps: Find Duplicate Candidates
+
+### What I Learned
+Today, I learned how to use Apex Lists, Sets, and Maps to identify duplicate candidates based on their email addresses.
+
+### Tasks Completed
+
+1. **Created a Duplicate Candidate**
+   - Created a duplicate candidate named Priya S.
+   - Used Priya Sharma's email in uppercase.
+
+2. **Created an Apex Class**
+   - Created an Apex Class named `CandidateDuplicates`.
+   - Used a Map to group candidates by email.
+
+3. **Normalized Email Addresses**
+   - Used `toLowerCase()` to make email comparison case-insensitive.
+   - Used `trim()` to remove unnecessary spaces.
+
+4. **Identified Duplicate Emails**
+   - Created the `duplicateEmails()` method.
+   - Used a Set to store unique duplicate email addresses.
+   - Executed the code using Execute Anonymous.
+
+5. **Verified and Cleaned Up Data**
+   - Checked the Debug Log for duplicate email results.
+   - Deleted the temporary duplicate candidate after testing.
+
+### Why Lists, Sets and Maps?
+
+- **List:** Stores multiple records in an ordered collection.
+- **Set:** Stores unique values and prevents duplicates.
+- **Map:** Stores data in key-value pairs, making it easier to group and access records.
+
+### Key Learning
+
+Learned how to use Apex collections, normalize email addresses, group candidate records, and identify duplicate emails using reusable Apex methods.
+
+**Status: Day 8 Completed ✅**
+
+
+
 
 
 
