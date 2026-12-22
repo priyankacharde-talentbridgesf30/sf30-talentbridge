@@ -359,6 +359,27 @@ Learned how SOQL relationships help retrieve data from related objects and how a
 **Day 9 Completed!**
 
 
+# Day 10 — DML Operations
+
+## What I Learned
+Today, I learned how to use DML operations in Apex to insert, update, upsert, delete, and restore Salesforce records.
+
+## Tasks Completed
+
+- Enabled the **External ID** option on the Candidate Email field.
+- Used **Upsert** to update the existing Rahul Verma record and create a new Meena Iyer record.
+- Updated all Applied Applications related to QA Engineer to the Screening stage.
+- Used **Delete** to remove Meena Iyer's Candidate record.
+- Used **Undelete** to restore Meena's deleted record using Apex.
+- Practiced using `ALL ROWS` to retrieve deleted records.
+- Tested the duplicate External ID scenario by creating Priya S with the same email as Priya Sharma.
+
+## Key Learning
+Understood how DML operations help manage Salesforce records and how Upsert prevents duplicate records when matching with a unique External ID.
+
+**Day 10 Completed!**
+
+
 
 
 
