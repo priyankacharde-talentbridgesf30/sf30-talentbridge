@@ -400,6 +400,33 @@ Learned how to avoid SOQL queries inside loops and write efficient, bulk-safe Ap
 **Day 11 Completed!**
 
 
+# Day 12 — Apex Triggers & Handler Class
+
+## What I Learned
+Today, I learned how to use Apex Triggers and Handler Classes to automate business processes in Salesforce.
+
+## Tasks Completed
+
+- Created an Apex Handler Class named `ApplicationTriggerHandler`.
+- Implemented logic to prevent duplicate Applications for the same Candidate and Job Opening.
+- Created an Apex Trigger named `ApplicationTrigger` on Application.
+- Used Before Insert to block duplicate Applications.
+- Used After Update to automatically close a Job Opening when a Candidate's Application Stage changes to Hired.
+- Tested duplicate Application prevention and automatic Job Opening closure successfully.
+
+## Key Learning
+Learned how to separate business logic into a Handler Class and use Apex Triggers to automate Salesforce processes.
+
+## Bonus Challenge
+- Triggers call handler methods to keep code clean, reusable, and maintainable.
+- `oldMap` helps identify when an Application Stage changes to Hired.
+
+**Day 12 Completed!**
+
+
+
+
+
 
 
 
