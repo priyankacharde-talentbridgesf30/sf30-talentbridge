@@ -381,6 +381,24 @@ Understood how DML operations help manage Salesforce records and how Upsert prev
 
 
 
+# Day 11 — Governor Limits & Bulkification
+
+## What I Learned
+Today, I learned about Salesforce Governor Limits and why writing bulk-safe Apex code is important.
+
+## Tasks Completed
+
+- Created 150 Candidate records and 150 related Application records using Apex.
+- Practiced code that caused the error `Too many SOQL queries: 101`.
+- Fixed the issue by using a relationship query instead of a SOQL query inside a loop.
+- Checked SOQL usage using `Limits.getQueries()` and `Limits.getLimitQueries()`.
+- Completed the bonus challenge using Set and Map to collect Candidate IDs and retrieve records efficiently.
+
+## Key Learning
+Learned how to avoid SOQL queries inside loops and write efficient, bulk-safe Apex code using relationship queries, Set, and Map.
+
+**Day 11 Completed!**
+
 
 
 
