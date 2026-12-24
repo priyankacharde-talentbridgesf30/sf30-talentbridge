@@ -402,6 +402,7 @@ Learned how to avoid SOQL queries inside loops and write efficient, bulk-safe Ap
 
 # Day 12 — Apex Triggers & Handler Class
 
+
 ## What I Learned
 Today, I learned how to use Apex Triggers and Handler Classes to automate business processes in Salesforce.
 
@@ -423,6 +424,33 @@ Learned how to separate business logic into a Handler Class and use Apex Trigger
 
 **Day 12 Completed!**
 
+
+# Day 13 — Apex Unit Testing
+
+## What I Learned
+Today, I learned how to write Apex Test Classes using test data, assertions, and bulk testing.
+
+## Tasks Completed
+
+- Created an Apex Test Class named `ApplicationTriggerTest`.
+- Used `@TestSetup` to create test data (Account, Job Opening, Candidate, and Application).
+- Tested duplicate Application prevention using `Assert.isFalse()` and `Assert.isTrue()`.
+- Tested automatic Job Opening closure when an Application Stage changes to Hired.
+- Created 200 Candidates and 200 Applications to test bulk processing.
+- Used `Test.startTest()` and `Test.stopTest()` to test execution.
+- Checked Apex Code Coverage for the Trigger and Handler Class.
+
+## Bonus Challenge
+
+- Changed `Hired` to `Offered` intentionally in the Handler Class.
+- Verified that `hiringClosesTheJob` failed as expected.
+- Restored the original code and successfully passed all three tests.
+
+## Key Learning
+
+Understood how Apex Unit Tests verify business logic, catch errors, and ensure triggers work correctly with bulk records.
+
+**Day 13 Completed!**
 
 
 
