@@ -454,6 +454,43 @@ Understood how Apex Unit Tests verify business logic, catch errors, and ensure t
 
 
 
+## Day 14/30 — Bulkification: Fixing Governor Limit Errors
+
+### What I Built
+- Reproduced a Governor Limit error while updating 150 Applications to Hired.
+- Identified SOQL queries and DML statements inside a loop.
+- Fixed the `closeFilledJobs()` method using Set and List collections.
+- Updated multiple Job Opening records with a single DML statement.
+- Added a new test method `hiring150AtOnceClosesTheJob()` to test bulk updates.
+
+### What I Learned
+- Why SOQL queries and DML statements should not be placed inside loops.
+- How to bulkify Apex trigger handler logic.
+- How Set helps avoid duplicate Job Opening IDs.
+- How to test bulk operations using 150 records.
+
+### Problem & Solution
+**Problem:** Updating 150 Applications to Hired caused the error `Too many SOQL queries: 101`.
+
+**Solution:** Moved SOQL and DML operations outside the loop and used collections to process records in bulk.
+
+### Test Results
+- Total Tests Passed: 4
+- Failures: 0
+- ApplicationTrigger Coverage: 100%
+- ApplicationTriggerHandler Coverage: 96%
+- Bulk Test Job Status: Closed
+
+### Bonus — Incident Note
+- Incident: Bulk update of 150 Applications failed due to a Governor Limit error.
+- Root Cause: SOQL and DML statements inside a loop.
+- Prevention: Bulkified the trigger handler and added a 150-record unit test.
+
+### Project Status
+Day 14 practical tasks and bonus completed successfully.
+
+
+
 
 
 
